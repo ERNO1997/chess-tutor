@@ -1,0 +1,11 @@
+.claude/settings.local.json
+.idea
+.DS_Store
+*.sqlite*
+*.pgn
+!tests/fixtures/pgn/*.pgn
+config.toml
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

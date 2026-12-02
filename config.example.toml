@@ -1,0 +1,10 @@
+# Copy to config.toml and edit. Environment variables override these values.
+
+# Your Chess.com username (env: CHESS_TUTOR_USERNAME)
+username = ""
+
+# Path to the Stockfish binary (env: CHESS_TUTOR_STOCKFISH)
+stockfish_path = ""
+
+# SQLite database file (env: CHESS_TUTOR_DB); default: chess-tutor.sqlite in the working directory
+# db_path = "chess-tutor.sqlite"
