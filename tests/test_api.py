@@ -16,7 +16,7 @@ def test_health_ok(tmp_path: Path):
     assert response.status_code == 200
     body = response.json()
     assert body["status"] == "ok"
-    assert body["schema_version"] == 1
+    assert body["schema_version"] == 2
 
 
 def test_stockfish_found_false_for_empty_and_missing(tmp_path: Path):

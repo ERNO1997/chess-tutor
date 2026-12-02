@@ -13,6 +13,7 @@ def test_defaults_without_file(tmp_settings):
     s = load_settings(env, cwd)
     assert s.username == ""
     assert s.stockfish_path == ""
+    assert s.contact == ""
     assert s.db_path == cwd / "chess-tutor.sqlite"
 
 
@@ -39,4 +40,14 @@ def test_malformed_toml(tmp_settings):
 def test_example_file_loads(tmp_settings):
     cwd, env = tmp_settings
     shutil.copy(ROOT / "config.example.toml", cwd / "config.toml")
-    assert load_settings(env, cwd).db_path == cwd / "chess-tutor.sqlite"
+    s = load_settings(env, cwd)
+    assert s.db_path == cwd / "chess-tutor.sqlite"
+    assert s.contact == ""
+
+
+def test_contact_env_overrides_file(tmp_settings):
+    cwd, env = tmp_settings
+    (cwd / "config.toml").write_text('contact = "a@example.com"\n')
+    assert load_settings(env, cwd).contact == "a@example.com"
+    env["CHESS_TUTOR_CONTACT"] = "b@example.com"
+    assert load_settings(env, cwd).contact == "b@example.com"

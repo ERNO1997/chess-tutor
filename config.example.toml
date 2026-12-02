@@ -6,5 +6,9 @@ username = ""
 # Path to the Stockfish binary (env: CHESS_TUTOR_STOCKFISH)
 stockfish_path = ""
 
+# Optional contact (email or URL) sent in the Chess.com User-Agent so they can reach you
+# about your traffic (env: CHESS_TUTOR_CONTACT)
+contact = ""
+
 # SQLite database file (env: CHESS_TUTOR_DB); default: chess-tutor.sqlite in the working directory
 # db_path = "chess-tutor.sqlite"

@@ -11,6 +11,7 @@ ENV_VARS = {
     "username": "CHESS_TUTOR_USERNAME",
     "stockfish_path": "CHESS_TUTOR_STOCKFISH",
     "db_path": "CHESS_TUTOR_DB",
+    "contact": "CHESS_TUTOR_CONTACT",
 }
 
 
@@ -23,6 +24,7 @@ class Settings:
     username: str
     stockfish_path: str
     db_path: Path
+    contact: str = ""
 
 
 def load_settings(env: Mapping[str, str] = os.environ, cwd: Path | None = None) -> Settings:
@@ -48,4 +50,5 @@ def load_settings(env: Mapping[str, str] = os.environ, cwd: Path | None = None) 
         username=pick("username", ""),
         stockfish_path=pick("stockfish_path", ""),
         db_path=db_path,
+        contact=pick("contact", ""),
     )

@@ -1,0 +1,41 @@
+{
+  "games": [
+    {
+      "url": "https://www.chess.com/game/live/100000001",
+      "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.11.03\"]\n[Round \"-\"]\n[White \"Bob\"]\n[Black \"Alice\"]\n[Result \"0-1\"]\n[Timezone \"UTC\"]\n[ECO \"C50\"]\n[ECOUrl \"https://www.chess.com/openings/Italian-Game\"]\n[UTCDate \"2026.11.03\"]\n[UTCTime \"18:04:12\"]\n[WhiteElo \"1500\"]\n[BlackElo \"1450\"]\n[TimeControl \"600+5\"]\n[Termination \"Alice won by resignation\"]\n[StartTime \"18:04:12\"]\n[EndDate \"2026.11.03\"]\n[EndTime \"18:06:40\"]\n[Link \"https://www.chess.com/game/live/100000001\"]\n\n1. e4 {[%clk 0:10:00]} 1... e5 {[%clk 0:10:03]} 2. Bc4 {[%clk 0:09:47]} 2... Nc6 {[%clk 0:09:58]} 3. Qh5 {[%clk 0:09:40.5]} 3... g6 {[%clk 0:09:30]} 4. Qf3 {[%clk 0:09:44]} 4... Nf6 {[%clk 0:09:20]} 0-1\n",
+      "time_control": "600+5",
+      "end_time": 1793729200,
+      "rated": true,
+      "uuid": "aaaaaaaa-0000-0000-0000-000000000001",
+      "initial_setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "time_class": "rapid",
+      "rules": "chess",
+      "white": {"rating": 1500, "result": "resigned", "@id": "https://api.chess.com/pub/player/bob", "username": "Bob", "uuid": "bbbbbbbb-0000-0000-0000-000000000001"},
+      "black": {"rating": 1450, "result": "win", "@id": "https://api.chess.com/pub/player/alice", "username": "Alice", "uuid": "bbbbbbbb-0000-0000-0000-000000000002"}
+    },
+    {
+      "url": "https://www.chess.com/game/daily/200000002",
+      "pgn": "[Event \"Let's Play!\"]\n[Site \"Chess.com\"]\n[Date \"2026.11.05\"]\n[Round \"-\"]\n[White \"alice\"]\n[Black \"Carol\"]\n[Result \"1/2-1/2\"]\n[Timezone \"UTC\"]\n[ECO \"B01\"]\n[UTCDate \"2026.11.05\"]\n[UTCTime \"09:00:00\"]\n[WhiteElo \"1200\"]\n[BlackElo \"1210\"]\n[TimeControl \"1/86400\"]\n[Termination \"Game drawn by agreement\"]\n\n1. e4 d5 2. exd5 Qxd5 1/2-1/2\n",
+      "time_control": "1/86400",
+      "end_time": 1794045600,
+      "rated": true,
+      "uuid": "aaaaaaaa-0000-0000-0000-000000000002",
+      "time_class": "daily",
+      "rules": "chess",
+      "white": {"rating": 1200, "result": "agreed", "@id": "https://api.chess.com/pub/player/alice", "username": "alice", "uuid": "bbbbbbbb-0000-0000-0000-000000000002"},
+      "black": {"rating": 1210, "result": "agreed", "@id": "https://api.chess.com/pub/player/carol", "username": "Carol", "uuid": "bbbbbbbb-0000-0000-0000-000000000003"}
+    },
+    {
+      "url": "https://www.chess.com/game/live/300000003",
+      "pgn": "[Event \"Live Chess - Chess960\"]\n[Site \"Chess.com\"]\n[Date \"2026.11.07\"]\n[White \"ALICE\"]\n[Black \"Dave\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"bbqnnrkr/pppppppp/8/8/8/8/PPPPPPPP/BBQNNRKR w HFhf - 0 1\"]\n[Variant \"Chess960\"]\n[UTCDate \"2026.11.07\"]\n[UTCTime \"12:00:00\"]\n[TimeControl \"180\"]\n\n1. e4 {[%clk 0:02:59]} 1... e5 {[%clk 0:02:58]} 1-0\n",
+      "time_control": "180",
+      "end_time": 1794230000,
+      "rated": true,
+      "uuid": "aaaaaaaa-0000-0000-0000-000000000003",
+      "time_class": "blitz",
+      "rules": "chess960",
+      "white": {"rating": 1300, "result": "win", "@id": "https://api.chess.com/pub/player/alice", "username": "ALICE", "uuid": "bbbbbbbb-0000-0000-0000-000000000002"},
+      "black": {"rating": 1280, "result": "resigned", "@id": "https://api.chess.com/pub/player/dave", "username": "Dave", "uuid": "bbbbbbbb-0000-0000-0000-000000000004"}
+    }
+  ]
+}
